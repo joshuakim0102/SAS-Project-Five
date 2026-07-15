@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_da9_icd9_flagging",
+  "source_file": "AMA_Hyunjoong_Kim.sas",
+  "source_blob_sha": "7936f9cb94b67b775e1cdc300a31f10c9c8b190c",
+  "source_commit": "dba6bad27b18c374aee388387b3f86a0f43c5960",
+  "notes": "The %DA9 macro's ICD-9-era diagnosis-flagging logic (housing instability, mistreatment, mood, anxiety, alcohol) using the original array/substr/IN(&codelist) pattern and code lists. Original reads year-by-year NIS extracts from an external libname (H:\\...\\NIS); adapted to run against a 10-row mock NIS-shaped table carried inline in script.sas so the flagging logic runs standalone (self-contained for a one-line curl). PROC FREQ over the derived flags produces the listing."
+}

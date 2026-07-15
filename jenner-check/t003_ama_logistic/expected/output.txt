@@ -1,0 +1,88 @@
+                                                   The FREQ Procedure
+
+                                Cumulative    Cumulative
+MS    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------
+0             7     35.00            7        35.00
+1             4     20.00           11        55.00
+2             5     25.00           16        80.00
+3             4     20.00           20       100.00
+                                     
+---------------------------  --------
+Number of Observations Read        20
+Number of Observations Used        20
+
+            Response Profile            
+    Probability modeled is disp='1'     
+
+Ordered Value  disp      Total Frequency
+-------------  --------  ---------------
+            1  0                      10
+            2  1                      10
+
+  Class Level Information   
+
+Class       Levels  Values  
+--------  --------  --------
+MS               4  0 1 2 3 
+agegrp           4  1 2 3 4 
+female           2  0 1     
+race2            4  1 2 3 4 
+MH2              2  0 1     
+SUB              2  0 1     
+gov4             3  1 2 3   
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+The LOGISTIC Procedure
+Response Variable: disp
+
+Criterion     Value
+---------  --------
+AIC          37.190
+-2 Log L      9.190
+SC           51.130
+
+            Analysis of Maximum Likelihood Estimates            
+
+Parameter  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------------  ---------------  ----------
+Intercept    1.2819          4.9135           0.0681      0.7942
+MS          -0.0113          3.2753           0.0000      0.9972
+MS          -0.0029          4.2707           0.0000      0.9995
+MS          -0.0050          4.8925           0.0000      0.9992
+female      -2.7100          1.2435           4.7499      0.0293
+agegrp       0.0716          2.3112           0.0010      0.9753
+agegrp       0.1538          1.9210           0.0064      0.9362
+agegrp       0.0346          3.1493           0.0001      0.9912
+race2       -0.0294          1.8956           0.0002      0.9876
+race2        0.1637          2.9158           0.0032      0.9552
+race2        0.0202          2.6140           0.0001      0.9938
+MH2          0.0129          4.1706           0.0000      0.9975
+gov4        -0.0926          2.3368           0.0016      0.9684
+gov4         0.0430          2.1290           0.0004      0.9839
+
+                     Odds Ratio Estimates                     
+
+Effect    Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+--------  --------------  -----------------  -----------------
+MS                 0.989              0.002            606.739
+MS                 0.997              0.000           4304.815
+MS                 0.995              0.000          14531.457
+female             0.067              0.006              0.761
+agegrp             1.074              0.012             99.620
+agegrp             1.166              0.027             50.344
+agegrp             1.035              0.002            496.258
+race2              0.971              0.024             39.882
+race2              1.178              0.004            357.310
+race2              1.020              0.006            171.321
+MH2                1.013              0.000           3593.921
+gov4               0.912              0.009             88.901
+gov4               1.044              0.016             67.743
+

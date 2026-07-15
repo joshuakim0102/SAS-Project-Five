@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_ama_logistic",
+  "source_file": "AMA_Hyunjoong_Kim.sas",
+  "source_blob_sha": "7936f9cb94b67b775e1cdc300a31f10c9c8b190c",
+  "source_commit": "dba6bad27b18c374aee388387b3f86a0f43c5960",
+  "notes": "The analysis stage: the combine/cleaning/regroup DATA step (MIT/SUB/MS derivation, payer/age/race regrouping, the AMA WHERE filter) followed by the %AMAA adjusted PROC LOGISTIC model (model disp = MS female agegrp race2 MH2 gov4). Original combines dir.dx1_2003-dir.dx1_2022 from an external libname; adapted to run against a 20-row mock AMA_ALL table carrying the flag columns. Parenthesized %MEND (AMAA) normalized to standard %MEND AMAA; logic and model unchanged."
+}

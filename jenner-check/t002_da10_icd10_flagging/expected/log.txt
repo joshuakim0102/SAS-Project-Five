@@ -1,0 +1,35 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260715T062217Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA nis
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote nis (10 rows, 22 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA DX1
+
+
+NOTE: Read 10 rows from nis.
+NOTE: Wrote DX1 (10 rows, 27 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA DX1
+
+
+NOTE: Read 10 rows from DX1.
+NOTE: Wrote DX1 (10 rows, 27 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_hit.spec.json
+NOTE: ODS plot written: freq_mis.spec.json
+NOTE: ODS plot written: freq_smd.spec.json
+NOTE: ODS plot written: freq_sas.spec.json
+NOTE: ODS plot written: freq_sop.spec.json
+NOTE: PROC FREQ statement used.
